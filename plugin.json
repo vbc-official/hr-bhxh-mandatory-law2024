@@ -1,0 +1,17 @@
+{
+  "name": "hr-bhxh-mandatory-law2024",
+  "displayName": "Xác định đối tượng đóng BHXH bắt buộc theo Luật BHXH 2024",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-bhxh-mandatory-law2024",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xác định đối tượng đóng BHXH bắt buộc theo Luật BHXH 2024 - Rà soát, phân loại chính xác các nhóm đối tượng thuộc diện tham gia BHXH bắt buộc | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-bhxh-mandatory-law2024 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-bhxh-mandatory-law2024"
+  ]
+}
